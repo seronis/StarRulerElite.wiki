@@ -1,0 +1,3 @@
+Welcome to the StarRulerElite wiki!
+
+The reason I am developing this mod is because I want to add features to Star Ruler that make a player feel like they are actually managing a space faring empire. I want to do this by having game mechanics that feel 'semi realistic' without being cumbersome, by having many options where each player can prioritize different things without there being one 'true way' to play the game, and by helping make the tedious micromanagement as automated as the player wants while still letting them have as tight of control as they desire.
