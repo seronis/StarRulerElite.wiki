@@ -5,7 +5,7 @@
 ***
 
 ### Current Implemented Changes:  
-For an in-depth change-log please see the [Releases](https://github.com/seronis/StarRulerElite/releases) page.
+For an in-depth change-log please see the [Releases](https://github.com/seronis/StarRulerElite/releases) page or the [ReadMe](https://github.com/seronis/StarRulerElite/blob/master/README.md) page.
 
 * New Game improvements
 * Empire identification updates
